@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://pypi.org/project/vision-browser/">
-    <img alt="PyPI" src="https://img.shields.io/pypi/v/vision-browser.svg">
+  <a href="https://pypi.org/project/vision-browser-async/">
+    <img alt="PyPI" src="https://img.shields.io/pypi/v/vision-browser-async.svg">
   </a>
-  <a href="https://pypi.org/project/vision-browser/">
-    <img alt="Python Versions" src="https://img.shields.io/pypi/pyversions/vision-browser.svg">
+  <a href="https://pypi.org/project/vision-browser-async/">
+    <img alt="Python Versions" src="https://img.shields.io/pypi/pyversions/vision-browser-async.svg">
   </a>
   <a href="https://github.com/diprog/vision-browser">
     <img alt="Repository" src="https://img.shields.io/badge/source-github-black">
@@ -34,9 +34,9 @@ Async client for the Vision browser automation platform. The library wraps both 
 
 ## Installation
 ```bash
-pip install vision-browser
+pip install vision-browser-async
 ```
-The package targets Python 3.13 and newer. Older interpreters are not supported.
+The package targets Python 3.13 and newer. Older interpreters are not supported. The installed module keeps the original import path (`vision_browser`).
 
 ## Quick start
 ```python
